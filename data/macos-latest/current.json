@@ -148,7 +148,7 @@
     {
       "name": "rust",
       "path": "/opt/homebrew/opt/rustup/bin/rustc",
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     {
       "name": "yarn",
