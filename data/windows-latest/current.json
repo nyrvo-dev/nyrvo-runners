@@ -2,8 +2,7 @@
   "docker": {
     "client_version": "29.7.2",
     "compose_version": "2.40.3",
-    "daemon_running": true,
-    "server_version": "29.7.2"
+    "daemon_running": false
   },
   "environment": {
     "names": [
@@ -169,7 +168,7 @@
     {
       "name": "composer",
       "path": "c:\\tools\\php\\composer.bat",
-      "version": "2.11.2"
+      "version": "2.11.3"
     },
     {
       "name": "dotnet",
@@ -214,7 +213,7 @@
     {
       "name": "rust",
       "path": "C:\\Users\\runneradmin\\.cargo\\bin\\rustc.exe",
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     {
       "name": "yarn",
