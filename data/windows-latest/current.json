@@ -228,7 +228,7 @@
   },
   "system": {
     "arch": "amd64",
-    "kernel": "3.6.10-5a1665c8.x86_64",
+    "kernel": "3.6.12-d25c02bd.x86_64",
     "os": "windows"
   }
 }
