@@ -128,12 +128,12 @@
     {
       "name": "node",
       "path": "/opt/homebrew/bin/node",
-      "version": "24.22.3"
+      "version": "24.23.0"
     },
     {
       "name": "npm",
       "path": "/opt/homebrew/bin/npm",
-      "version": "11.19.1"
+      "version": "11.21.3"
     },
     {
       "name": "python",
