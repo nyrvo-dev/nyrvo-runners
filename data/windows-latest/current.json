@@ -169,17 +169,17 @@
     {
       "name": "composer",
       "path": "c:\\tools\\php\\composer.bat",
-      "version": "2.11.3"
+      "version": "2.11.4"
     },
     {
       "name": "dotnet",
       "path": "C:\\Program Files\\dotnet\\dotnet.exe",
-      "version": "11.0.100"
+      "version": "11.0.101"
     },
     {
       "name": "go",
-      "path": "C:\\hostedtoolcache\\windows\\go\\1.26.11\\x64\\bin\\go.exe",
-      "version": "1.26.11"
+      "path": "C:\\hostedtoolcache\\windows\\go\\1.26.12\\x64\\bin\\go.exe",
+      "version": "1.26.12"
     },
     {
       "name": "java",
@@ -189,7 +189,7 @@
     {
       "name": "node",
       "path": "C:\\Program Files\\nodejs\\node.exe",
-      "version": "22.23.5"
+      "version": "22.24.0"
     },
     {
       "name": "npm",
