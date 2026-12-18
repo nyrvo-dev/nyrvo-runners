@@ -118,7 +118,7 @@
     {
       "name": "dotnet",
       "path": "/usr/local/bin/dotnet",
-      "version": "11.0.101"
+      "version": "11.0.100"
     },
     {
       "name": "java",
@@ -128,7 +128,7 @@
     {
       "name": "node",
       "path": "/opt/homebrew/bin/node",
-      "version": "24.24.0"
+      "version": "24.23.0"
     },
     {
       "name": "npm",
@@ -138,7 +138,7 @@
     {
       "name": "python",
       "path": "/opt/homebrew/bin/python3",
-      "version": "3.15.3"
+      "version": "3.15.2"
     },
     {
       "name": "ruby",

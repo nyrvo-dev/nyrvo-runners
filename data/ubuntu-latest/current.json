@@ -128,17 +128,17 @@
     {
       "name": "composer",
       "path": "/usr/bin/composer",
-      "version": "2.11.3"
+      "version": "2.11.4"
     },
     {
       "name": "dotnet",
       "path": "/usr/bin/dotnet",
-      "version": "11.0.100"
+      "version": "11.0.101"
     },
     {
       "name": "go",
       "path": "/usr/bin/go",
-      "version": "1.26.11"
+      "version": "1.26.12"
     },
     {
       "name": "java",
@@ -148,12 +148,12 @@
     {
       "name": "node",
       "path": "/usr/local/bin/node",
-      "version": "24.22.3"
+      "version": "24.24.0"
     },
     {
       "name": "npm",
       "path": "/usr/local/bin/npm",
-      "version": "11.19.1"
+      "version": "11.21.3"
     },
     {
       "name": "php",
@@ -187,7 +187,7 @@
   },
   "system": {
     "arch": "amd64",
-    "kernel": "7.0.0-1020-azure",
+    "kernel": "7.0.0-1024-azure",
     "os": "linux"
   }
 }
